@@ -18,7 +18,7 @@ export const metadata = {
   openGraph: {
     title: "Aastha Joshi",
     description: "Engineer, developer and writer.",
-    url: "https://aryanbharti.com",
+    url: "https://aasthajoshi.com",
     siteName: "Aastha Joshi",
     locale: "en_US",
     type: "website",
